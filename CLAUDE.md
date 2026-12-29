@@ -3,8 +3,8 @@
 Repo ini hanya tempat unduhan pembaruan untuk aplikasi Android Akal Kampung Cerita. **Sumber programnya tidak di sini.**
 
 Untuk melanjutkan pengembangan:
-1. Sumbernya ada di repo privat `haisyraabdullah-hub/sebait-dakwah-studio`, cabang **`apk-cerita`** (bukan `main`).
-2. Baca `CLAUDE.md` di cabang itu lebih dulu. Semua aturan, alur kerja, dan keadaan terakhir ada di sana.
+1. Sumbernya ada di repo privat `haisyraabdullah-hub/akal-kampung-cerita`, cabang **`main`**.
+2. Baca `CLAUDE.md` di repo itu lebih dulu. Semua aturan, alur kerja, dan keadaan terakhir ada di sana.
 
 Aturan repo ini:
 - Harus tetap publik dan namanya tidak boleh diganti, karena alamatnya tertanam di aplikasi.
